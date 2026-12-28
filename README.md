@@ -1,49 +1,30 @@
-<h3 align="center"><img src="https://icon-library.com/images/france-icon/france-icon-15.jpg"/ width="45"></h3>
+<p><a href="https://exe-porfolio.netlify.app/">
+  <img src="assets/entete.svg" width="100%" alt="Cyril Sauron. Logiciels métier, sites web et automatisation à Rennes.">
+</a></p>
 
-[![wakatime](https://wakatime.com/badge/user/5cfedfe5-3f21-4fe1-bd62-f4a8ea9f5168.svg)](https://wakatime.com/@5cfedfe5-3f21-4fe1-bd62-f4a8ea9f5168)
+Je suis développeur indépendant à Rennes, sous le nom **Exelium Corp**. Je crée des logiciels de gestion et des sites web pour des artisans et des petites entreprises, et j'automatise les tâches qui leur prennent du temps.
 
-<p align="center"> 
- <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=1DF760&center=true&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+CSauron+" alt="Typing SVG" /></a>
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1000&pause=100&color=1DF760&center=true&vCenter=true&multiline=true&width=689&height=220&lines=+Junior+developer+from+FRANCE%2CRennes%2C+;Oui+oui+des+baguettes.+;+%F0%9F%8C%B1+I%E2%80%99m+currently+learning+ASM,+C%2C+Sh%2C+and+other+;%F0%9F%91%80+I%E2%80%99m+interested+in+dev+%2C+bike+ride%2C+and+car+drifting%2Fride.+;%F0%9F%92%9E%EF%B8%8F+Go+to+the+real+HUNTER+;on+the+right+path." alt="Typing SVG" /></a>
-</p>
-<h2 align="center"> Nombres de Visites :</h2>
-<p align="center"> 
-  <img src="https://profile-counter.glitch.me/CS-Pablo/count.svg" />
-</p>
+Je suis passé par le C et les projets de l'école 42. Aujourd'hui, je travaille surtout en JavaScript, avec le moins de dépendances possible.
 
-<h2 align="center">My Dev environment :</h2>
+### [Parler de votre projet →](https://exe-porfolio.netlify.app/informatique#contact)
 
-<h4 align="center">  <img src="https://fivem-vscode.gallerycdn.vsassets.io/extensions/fivem-vscode/fivem-vscode/0.3.1/1641809875370/Microsoft.VisualStudio.Services.Icons.Default" alt="5m" width="40" height="40"/> Five M devs.</h4>
+## Projets
 
-<h2 align="center">   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VSCODE" width="40" height="40"/>   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firefox/firefox-original.svg" alt="firefox" width="40" height="40"/> <img src="https://image.similarpng.com/very-thumbnail/2021/09/Ubuntu-logo-on-transparent-background-PNG.png" alt="VSCODE" width="40" height="40"/></h2>
+| Projet | En bref |
+|:--|:--|
+| **Business&nbsp;OS**<br>Dépôt privé | Mon logiciel de gestion : factures, dépenses, stocks et véhicules. Je l'ai conçu pour mon entreprise, qui tourne dessus.<br>`Node.js` `SQLite` |
+| **[Site&nbsp;Exelium](https://exe-porfolio.netlify.app/)**<br>[Voir le code](https://github.com/CS-Pablo/exelium-portfolio) | Le site de mon entreprise, sans framework.<br>`JavaScript` `HTML` `CSS` |
+| **[minishell](https://github.com/CS-Pablo/minishell)** | Un petit interpréteur de commandes Unix.<br>`C` |
+| **[minitalk](https://github.com/CS-Pablo/minitalk)** | Deux programmes qui s'envoient du texte avec des signaux Unix.<br>`C` |
+| **[boot_loader](https://github.com/CS-Pablo/boot_loader)** | Un programme d'amorçage qui lance un noyau minimal.<br>`Assembleur` `C` |
 
-<p align="center"> 
-    <a href="https://www.java.com" target="_blank"> <img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png"/> </a>
-    <a href="https://reactjs.org/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/react-native.png"/> </a>
-    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://img.icons8.com/color/48/000000/javascript.png"/> </a> 
-    <a href="https://www.w3.org/html/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/html-5.png"/> </a> 
-    <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/css3.png"/> </a> 
-    <a style="padding-right:8px;" href="https://www.mysql.com/" target="_blank"> <img src="https://img.icons8.com/fluent/50/000000/mysql-logo.png"/> </a>
-    <a href="https://git-scm.com/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/git.png"/> </a>
-   <a href="https://media.licdn.com/" target="_blank"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBLHdY5kEI1kMs_CzI2yMzH6z6eIOMPg7-dw&s" width="40" height="40"/> </a>  
-    <a href="https://media.licdn.com/" target="_blank"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEATrOto7b7NmY1F2TwdxVeisfdYED5puL8w&s" width="40" height="40"/> </a>  
-    
-</p>
+## Outils
 
-<h3 align="center"><a href="https://github.com/SubhamRaoniar28/github-readme-streak-stats"><img title="🔥 Obtenez des statistiques de séquences pour votre profil sur git.io/streak-stats" alt="" src="https://github-readme-streak-stats.herokuapp.com/?user=CS-Pablo&theme=shadow_green"/></a></h3>
-<h2 align="center"> 📊 My Github's stats : </2>
-<a align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/outils-sombre.svg">
+  <img src="assets/outils-clair.svg" alt="JavaScript, Node.js, SQLite, HTML, CSS, Three.js, Blender, C, Bash, Linux et Git">
+</picture>
 
-    
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=CS-Pablo&layout=compact&langs_count=100&theme=shadow_green) 
-</a>
-> [!TIP]
-> TEST
+## Hors écran
 
-
-
-
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=CS-Pablo&theme=vue)](https://github.com/LQuatre/github-readme-activity-graph)
-
-
-
+Du vélo, des voitures et un peu de drift. Je vends aussi du [bois de chauffage](https://exe-porfolio.netlify.app/bois-de-chauffage) autour de Rennes.
