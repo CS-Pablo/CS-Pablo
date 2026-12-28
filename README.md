@@ -16,7 +16,7 @@ Je suis passé par le C et les projets de l'école 42. Aujourd'hui, je travaille
 | **[Site&nbsp;Exelium](https://exe-porfolio.netlify.app/)**<br>[Voir le code](https://github.com/CS-Pablo/exelium-portfolio) | Le site de mon entreprise, sans framework.<br>`JavaScript` `HTML` `CSS` |
 | **[minishell](https://github.com/CS-Pablo/minishell)** | Un petit interpréteur de commandes Unix.<br>`C` |
 | **[minitalk](https://github.com/CS-Pablo/minitalk)** | Deux programmes qui s'envoient du texte avec des signaux Unix.<br>`C` |
-| **[boot_loader](https://github.com/CS-Pablo/boot_loader)** | Un programme d'amorçage qui lance un noyau minimal.<br>`Assembleur` `C` |
+| **[boot_loader](https://github.com/CS-Pablo/boot_loader)** | Un exercice d'amorçage : passage en mode protégé et noyau minimal.<br>`Assembleur` `C` |
 
 ## Outils
 
